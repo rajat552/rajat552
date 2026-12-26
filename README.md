@@ -40,10 +40,10 @@
 
 | Project | Focus / Stack | Description |
 | :--- | :--- | :--- |
-| **Boa JS Engine** | Open Source / JS Engine | Contributing to ECMAScript-compliant JavaScript engine development |
-| **PayMesh AI** | FinTech / AI | AI-powered payment routing and mesh orchestration platform |
-| **Krikuzz Live** | Full-Stack / Real-Time | Live interactive quiz and real-time engagement platform |
-| **KiranaSaathi AI** | Retail / Generative AI | AI-powered assistant for local kirana store management |
+| [**Boa JS Engine**](https://github.com/boa-dev/boa) | Open Source / JS Engine | Contributing to ECMAScript-compliant JavaScript engine development |
+| [**PayMesh AI**](https://github.com/rajat552/paymesh-ai) | FinTech / AI | AI-powered payment routing and mesh orchestration platform |
+| [**Krikuzz Live**](https://github.com/rajat552/krikuzz-live) | Full-Stack / Real-Time | Live interactive quiz and real-time engagement platform |
+| [**KiranaSaathi AI**](https://github.com/rajat552/kiranasaathi-ai) | Retail / Generative AI | AI-powered assistant for local kirana store management |
 
 ---
 
