@@ -41,9 +41,9 @@
 | Project | Focus / Stack | Description |
 | :--- | :--- | :--- |
 | **Boa JS Engine** | Open Source / JS Engine | Contributing to ECMAScript-compliant JavaScript engine development |
-| [**Event-Driven-Congestion**](https://github.com/rajat552/Event-Driven-Congestion) | Python | Event-driven congestion modeling and simulation |
-| [**wasteledger-project**](https://github.com/rajat552/wasteledger-project) | JavaScript | Full-stack waste management and ledger tracking application |
-| [**ELECTROTHON-7.0**](https://github.com/rajat552/ELECTROTHON-7.0) | Hackathon | Rapid-prototyped solution built for Electrothon 7.0 |
+| **PayMesh AI** | FinTech / AI | AI-powered payment routing and mesh orchestration platform |
+| **Krikuzz Live** | Full-Stack / Real-Time | Live interactive quiz and real-time engagement platform |
+| **KiranaSaathi AI** | Retail / Generative AI | AI-powered assistant for local kirana store management |
 
 ---
 
